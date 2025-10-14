@@ -94,7 +94,7 @@
                 <!-- <h1 class="text-primary"><i class="fas fa-search-dollar me-3"></i>Stocker</h1> -->
                 <img src="{{ asset('/uploads/setting/' . $setting->logo_path) }}" alt="Logo">
             </a>
-            <div class="bg-white px-3 py-1 rounded d-flex justify-content-between align-items-center d-block d-md-none">
+            {{-- <div class="bg-white px-3 py-1 rounded d-flex justify-content-between align-items-center d-block d-md-none">
                 <a href="{{ url('set-language/en') }}"
                     id="lang-en"
                     class="me-2 text-lang {{ $lang == 'en' ? 'text-danger' : '' }}"
@@ -106,10 +106,10 @@
                     id="lang-bn"
                     class="text-lang {{ $lang == 'bn' ? 'text-danger' : '' }}"
                     data-lang="bn">বাং</a>
-            </div>
-            <span id="catalogue-id" class=" text-dark text-decoration-none d-block d-md-none">
+            </div> --}}
+            {{-- <span id="catalogue-id" class=" text-dark text-decoration-none d-block d-md-none">
                             <a href="/#catalogue-section" class="text-black" data-lang="en">{{ session('lang') == 'en' ? 'CATALOGUE' : 'ক্যাটালগ'}}</a>
-                        </span>
+                        </span> --}}
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
                 <span class="fa fa-bars"></span>
             </button>

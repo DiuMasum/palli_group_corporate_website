@@ -33,7 +33,7 @@
   <div class="container-fluid custom-container-size">
     <div class="row text-center">
       <div class="col-md-4 mb-4">
-        <a href="#sister-concerns" class="link-card d-block p-4 rounded-3 h-100">
+        <a href="{{ route('projects') }}" class="link-card d-block p-4 rounded-3 h-100">
           <div class="icon-circle mx-auto mb-3">
             <i class="fas fa-building"></i>
           </div>
@@ -43,7 +43,7 @@
       </div>
 
       <div class="col-md-4 mb-4">
-        <a href="#about" class="link-card d-block p-4 rounded-3 h-100">
+        <a href="{{ route('aboutushistory') }}" class="link-card d-block p-4 rounded-3 h-100">
           <div class="icon-circle mx-auto mb-3">
             <i class="fas fa-info-circle"></i>
           </div>
@@ -53,7 +53,7 @@
       </div>
 
       <div class="col-md-4 mb-4">
-        <a href="#contact" class="link-card d-block p-4 rounded-3 h-100">
+        <a href="{{ route('contactus') }}" class="link-card d-block p-4 rounded-3 h-100">
           <div class="icon-circle mx-auto mb-3">
             <i class="fas fa-envelope"></i>
           </div>

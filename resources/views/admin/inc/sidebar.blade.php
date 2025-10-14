@@ -18,7 +18,7 @@
                 <span> {{ trans_choice('dashboard.quote', 2) }} </span>
             </a>
         </li>
-        <li>
+        {{-- <li>
             <a href="javascript: void(0);">
                 <span class="icon"><i class="fas fa-file"></i></span>
                 <span> Crops</span>
@@ -51,14 +51,14 @@
                 </li>
 
             </ul>
-        </li>
+        </li> --}}
 
-        <li>
+        {{-- <li>
             <a href="{{ route('admin.invoice.index') }}">
                 <span class="icon"><i class="fas fa-file-invoice-dollar"></i></span>
                 <span> {{ trans_choice('dashboard.invoice', 2) }} </span>
             </a>
-        </li>
+        </li> --}}
         <li>
             <a href="{{ route('admin.chairman_message.index') }}">
                 <span class="icon"><i class="fas fa-file-invoice-dollar"></i></span>
@@ -70,7 +70,7 @@
             <a href="javascript: void(0);">
                 <span class="icon"><i class="fas fa-newspaper"></i></span>
                 {{-- <span> {{ trans_choice('dashboard.blog', 2) }} </span> --}}
-                <span>Newsletter</span>
+                <span>Blog</span>
                 <span class="menu-arrow"></span>
             </a>
             <ul class="nav-second-level" aria-expanded="false">
@@ -84,7 +84,7 @@
             </ul>
         </li>
 
-        <li>
+        {{-- <li>
             <a href="javascript: void(0);">
                 <span class="icon"><i class="far fa-images"></i></span>
                 <span> {{ trans_choice('dashboard.portfolio', 2) }} </span>
@@ -98,15 +98,14 @@
                         href="{{ route('admin.portfolio-category.index') }}">{{ trans_choice('dashboard.portfolio_category', 2) }}</a>
                 </li>
             </ul>
-        </li>
+        </li> --}}
 
-
-        <li>
+        {{-- <li>
             <a href="{{ route('admin.pricing.index') }}">
                 <span class="icon"><i class="fas fa-tags"></i></span>
                 <span> {{ trans_choice('dashboard.pricing', 2) }} </span>
             </a>
-        </li>
+        </li> --}}
 
         <li>
             <a href="javascript: void(0);">
@@ -151,7 +150,7 @@
             </ul>
         </li>
 
-        <li>
+        {{-- <li>
             <a href="javascript: void(0);">
                 <span class="icon"><i class="fas fa-comments"></i></span>
                 <span> {{ trans_choice('Wheel Slider', 2) }} </span>
@@ -163,9 +162,9 @@
                     <a href="{{ route('admin.wheel_slider_center.index') }}">{{ trans_choice('Center Image', 2) }}</a>
                 </li>
             </ul>
-        </li>
+        </li> --}}
 
-        <li>
+        {{-- <li>
             <a href="javascript: void(0);">
                 <span class="icon"><i class="fas fa-comments"></i></span>
                 <span> {{ trans_choice('Home Catalogue', 2) }} </span>
@@ -177,9 +176,9 @@
                     <a href="{{ route('admin.bangla_catalogue.index') }}">{{ trans_choice('Bangla Catalogue', 2) }}</a>
                 </li>
             </ul>
-        </li>
+        </li> --}}
 
-        <li>
+        {{-- <li>
             <a href="javascript: void(0);">
                 <span class="icon"><i class="fas fa-comments"></i></span>
                 <span> {{ trans_choice('About Catalogue', 2) }} </span>
@@ -195,7 +194,7 @@
                     <a href="{{ route('admin.about_catalogue_two_pdf_bangla.index') }}">{{ trans_choice('Upload Two Pdf Bangla', 2) }}</a>
                 </li>
             </ul>
-        </li>
+        </li> --}}
 
         <!--<li>-->
         <!--    <a href="{{ route('admin.gallery.index') }}">-->
@@ -240,48 +239,55 @@
             </a>
         </li>
 
-        <li>
+        {{-- <li>
             <a href="{{ route('admin.testimonial.index') }}">
                 <span class="icon"><i class="fas fa-comments"></i></span>
                 <span>Features</span>
             </a>
-        </li>
-        <li>
+        </li> --}}
+
+        {{-- <li>
             <a href="{{ route('admin.mission.index') }}">
                 <span class="icon"><i class="fas fa-comments"></i></span>
                 <span>Mission Content</span>
             </a>
-        </li>
-        <li>
+        </li> --}}
+
+        {{-- <li>
             <a href="{{ route('admin.research.index') }}">
                 <span class="icon"><i class="fas fa-comments"></i></span>
                 <span>R & D</span>
             </a>
-        </li>
-        <li>
+        </li> --}}
+
+        {{-- <li>
             <a href="{{ route('admin.farmer.index') }}">
                 <span class="icon"><i class="fas fa-comments"></i></span>
                 <span>Farmer</span>
             </a>
-        </li>
+        </li> --}}
+
         <li>
             <a href="{{ route('admin.project.index') }}">
                 <span class="icon"><i class="fas fa-comments"></i></span>
                 <span>Project</span>
             </a>
         </li>
+
         <li>
             <a href="{{ route('admin.history.index') }}">
                 <span class="icon"><i class="fas fa-comments"></i></span>
                 <span>Company History</span>
             </a>
         </li>
+
         <li>
             <a href="{{ route('admin.info.index') }}">
                 <span class="icon"><i class="fas fa-comments"></i></span>
                 <span>Company Info</span>
             </a>
         </li>
+
         <li>
             <a href="{{ route('admin.work-process.index') }}">
                 <span class="icon"><i class="fas fa-chart-line"></i></span>
@@ -289,19 +295,19 @@
             </a>
         </li>
 
-        <li>
+        {{-- <li>
             <a href="{{ route('admin.why-choose-us.index') }}">
                 <span class="icon"><i class="fas fa-hand-point-right"></i></span>
                 <span> {{ trans_choice('dashboard.feature', 2) }} </span>
             </a>
-        </li>
+        </li> --}}
 
-        <li>
+        {{-- <li>
             <a href="{{ route('admin.counter.index') }}">
                 <span class="icon"><i class="fas fa-stopwatch-20"></i></span>
                 <span> {{ trans_choice('dashboard.counter', 2) }} </span>`
             </a>
-        </li>
+        </li> --}}
 
         <li>
             <a href="{{ route('admin.contact.index') }}">
@@ -334,7 +340,7 @@
             </ul>
         </li>
 
-        <li>
+        {{-- <li>
             <a href="javascript: void(0);">
                 <span class="icon"><i class="fas fa-language"></i></span>
                 <span> {{ trans_choice('dashboard.language', 2) }} </span>
@@ -348,7 +354,7 @@
                         target="_blank">{{ trans_choice('dashboard.translation', 2) }}</a>
                 </li>
             </ul>
-        </li>
+        </li> --}}
 
         <li>
             <a href="javascript: void(0);">
